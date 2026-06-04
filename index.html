@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ORRERY — Precision-engineered luxury timepieces. Explore our flagship collections." />
+  <title>ORRERY | Luxury Timepieces</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Barlow+Condensed:wght@300;400;500;600&family=Barlow:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body data-theme="dark">
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">ORRERY</a>
+      <nav class="header__nav" id="nav">
+        <ul class="header__nav-list">
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#brand">Heritage</a></li>
+          <li><a href="#partners">Ambassadors</a></li>
+          <li><a href="#showcase">Showcase</a></li>
+          <li><a href="#news">Journal</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button class="header__search-btn" id="searchToggle" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-toggle__icon"></span>
+        </button>
+        <button class="header__hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Search bar -->
+    <div class="search-bar" id="searchBar">
+      <input type="text" placeholder="Search collections, models..." />
+      <button class="search-bar__close" id="searchClose">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__gradient"></div>
+      <div class="hero__mesh"></div>
+    </div>
+    <div class="hero__watch-visual">
+      <div class="watch-ring watch-ring--outer"></div>
+      <div class="watch-ring watch-ring--mid"></div>
+      <div class="watch-ring watch-ring--inner"></div>
+      <div class="watch-face">
+        <div class="watch-face__dial">
+          <div class="watch-hand watch-hand--hour" id="hourHand"></div>
+          <div class="watch-hand watch-hand--minute" id="minuteHand"></div>
+          <div class="watch-hand watch-hand--second" id="secondHand"></div>
+          <div class="watch-face__center"></div>
+          <!-- Hour markers -->
+          <div class="watch-marker" style="--i:0"></div>
+          <div class="watch-marker" style="--i:1"></div>
+          <div class="watch-marker" style="--i:2"></div>
+          <div class="watch-marker" style="--i:3"></div>
+          <div class="watch-marker" style="--i:4"></div>
+          <div class="watch-marker" style="--i:5"></div>
+          <div class="watch-marker" style="--i:6"></div>
+          <div class="watch-marker" style="--i:7"></div>
+          <div class="watch-marker" style="--i:8"></div>
+          <div class="watch-marker" style="--i:9"></div>
+          <div class="watch-marker" style="--i:10"></div>
+          <div class="watch-marker" style="--i:11"></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__content">
+      <span class="hero__eyebrow fade-in" data-delay="0">New Collection 2025</span>
+      <h1 class="hero__title fade-in" data-delay="100">
+        <em>Time</em><br />Engineered<br />to Perfection
+      </h1>
+      <p class="hero__sub fade-in" data-delay="200">Where mechanical mastery meets radical design — each piece a testament to human precision.</p>
+      <div class="hero__cta fade-in" data-delay="300">
+        <a href="#collections" class="btn btn--primary">Explore Collections</a>
+        <a href="#brand" class="btn btn--ghost">Our Heritage</a>
+      </div>
+    </div>
+    <div class="hero__scroll-cue">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== TICKER ========== -->
+  <div class="ticker">
+    <div class="ticker__track">
+      <span>ORRERY TIMEPIECES</span><span class="ticker__sep">—</span>
+      <span>PRECISION ENGINEERING</span><span class="ticker__sep">—</span>
+      <span>SINCE 1997</span><span class="ticker__sep">—</span>
+      <span>HANDCRAFTED IN SWITZERLAND</span><span class="ticker__sep">—</span>
+      <span>LIMITED EDITIONS</span><span class="ticker__sep">—</span>
+      <span>ORRERY TIMEPIECES</span><span class="ticker__sep">—</span>
+      <span>PRECISION ENGINEERING</span><span class="ticker__sep">—</span>
+      <span>SINCE 1997</span><span class="ticker__sep">—</span>
+      <span>HANDCRAFTED IN SWITZERLAND</span><span class="ticker__sep">—</span>
+      <span>LIMITED EDITIONS</span><span class="ticker__sep">—</span>
+    </div>
+  </div>
+
+  <!-- ========== FEATURED COLLECTION ========== -->
+  <section class="collections" id="collections">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Collections</span>
+        <h2 class="section-title">Flagship Timepieces</h2>
+      </div>
+      <div class="collections__grid">
+
+        <div class="watch-card reveal" data-delay="0">
+          <div class="watch-card__img">
+            <div class="watch-card__visual" data-color="#c8a96e">
+              <svg class="watch-svg" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="90" cy="90" r="75" fill="none" stroke="#c8a96e" stroke-width="6"/>
+                <circle cx="90" cy="90" r="60" fill="#1a1a1a" stroke="#c8a96e" stroke-width="2"/>
+                <circle cx="90" cy="90" r="55" fill="none" stroke="#c8a96e" stroke-width="0.5" stroke-dasharray="4 4"/>
+                <line x1="90" y1="42" x2="90" y2="55" stroke="#c8a96e" stroke-width="2"/>
+                <line x1="138" y1="90" x2="125" y2="90" stroke="#c8a96e" stroke-width="2"/>
+                <line x1="90" y1="138" x2="90" y2="125" stroke="#c8a96e" stroke-width="2"/>
+                <line x1="42" y1="90" x2="55" y2="90" stroke="#c8a96e" stroke-width="2"/>
+                <line x1="90" y1="90" x2="90" y2="60" stroke="#c8a96e" stroke-width="1.5"/>
+                <line x1="90" y1="90" x2="108" y2="90" stroke="#c8a96e" stroke-width="2"/>
+                <circle cx="90" cy="90" r="4" fill="#c8a96e"/>
+                <text x="90" y="115" text-anchor="middle" fill="#c8a96e" font-size="9" font-family="serif" letter-spacing="3">TOURBILLON</text>
+                <circle cx="90" cy="90" r="78" fill="none" stroke="#c8a96e" stroke-width="1" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="watch-card__overlay">
+              <a href="#" class="watch-card__view">View Details</a>
+            </div>
+          </div>
+          <div class="watch-card__info">
+            <span class="watch-card__ref">ORR-T01</span>
+            <h3 class="watch-card__name">Tourbillon Skeleton</h3>
+            <p class="watch-card__mat">18K Rose Gold — Sapphire Crystal</p>
+            <span class="watch-card__price">From CHF 285,000</span>
+          </div>
+        </div>
+
+        <div class="watch-card reveal" data-delay="80">
+          <div class="watch-card__img">
+            <div class="watch-card__visual" data-color="#8ecfc9">
+              <svg class="watch-svg" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+                <rect x="30" y="30" width="120" height="120" rx="20" fill="none" stroke="#8ecfc9" stroke-width="5"/>
+                <rect x="45" y="45" width="90" height="90" rx="12" fill="#0d1f1e" stroke="#8ecfc9" stroke-width="1.5"/>
+                <line x1="90" y1="90" x2="90" y2="58" stroke="#8ecfc9" stroke-width="1.5"/>
+                <line x1="90" y1="90" x2="112" y2="90" stroke="#8ecfc9" stroke-width="2.5"/>
+                <circle cx="90" cy="90" r="3.5" fill="#8ecfc9"/>
+                <rect x="85" y="68" width="10" height="10" fill="none" stroke="#8ecfc9" stroke-width="1" rx="2"/>
+                <text x="90" y="118" text-anchor="middle" fill="#8ecfc9" font-size="7" font-family="sans-serif" letter-spacing="2">CHRONOGRAPH</text>
+                <circle cx="65" cy="75" r="10" fill="none" stroke="#8ecfc9" stroke-width="1"/>
+                <circle cx="115" cy="75" r="10" fill="none" stroke="#8ecfc9" stroke-width="1"/>
+              </svg>
+            </div>
+            <div class="watch-card__overlay">
+              <a href="#" class="watch-card__view">View Details</a>
+            </div>
+          </div>
+          <div class="watch-card__info">
+            <span class="watch-card__ref">ORR-C08</span>
+            <h3 class="watch-card__name">Chronograph Sport</h3>
+            <p class="watch-card__mat">Titanium Case — NTPT Carbon</p>
+            <span class="watch-card__price">From CHF 140,000</span>
+          </div>
+        </div>
+
+        <div class="watch-card reveal" data-delay="160">
+          <div class="watch-card__img">
+            <div class="watch-card__visual" data-color="#e8d5b7">
+              <svg class="watch-svg" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="90" cy="90" rx="78" ry="78" fill="none" stroke="#e8d5b7" stroke-width="5"/>
+                <ellipse cx="90" cy="90" rx="65" ry="65" fill="#1c1610" stroke="#e8d5b7" stroke-width="1"/>
+                <ellipse cx="90" cy="90" rx="62" ry="62" fill="none" stroke="#e8d5b7" stroke-width="0.5" stroke-dasharray="2 8"/>
+                <line x1="90" y1="90" x2="90" y2="38" stroke="#e8d5b7" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="90" y1="90" x2="128" y2="100" stroke="#e8d5b7" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="90" cy="90" r="5" fill="#e8d5b7"/>
+                <text x="90" y="110" text-anchor="middle" fill="#e8d5b7" font-size="8" font-family="serif" letter-spacing="2">PERPETUAL</text>
+                <text x="90" y="70" text-anchor="middle" fill="#e8d5b7" font-size="6" font-family="serif" letter-spacing="1" opacity="0.6">CALENDAR</text>
+              </svg>
+            </div>
+            <div class="watch-card__overlay">
+              <a href="#" class="watch-card__view">View Details</a>
+            </div>
+          </div>
+          <div class="watch-card__info">
+            <span class="watch-card__ref">ORR-P12</span>
+            <h3 class="watch-card__name">Perpetual Calendar</h3>
+            <p class="watch-card__mat">White Gold — Alligator Strap</p>
+            <span class="watch-card__price">From CHF 320,000</span>
+          </div>
+        </div>
+
+        <div class="watch-card reveal" data-delay="240">
+          <div class="watch-card__img">
+            <div class="watch-card__visual" data-color="#b5c9e8">
+              <svg class="watch-svg" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="90,15 165,52 165,128 90,165 15,128 15,52" fill="none" stroke="#b5c9e8" stroke-width="4"/>
+                <polygon points="90,32 148,62 148,118 90,148 32,118 32,62" fill="#111820" stroke="#b5c9e8" stroke-width="1.5"/>
+                <line x1="90" y1="90" x2="90" y2="52" stroke="#b5c9e8" stroke-width="1.5"/>
+                <line x1="90" y1="90" x2="120" y2="90" stroke="#b5c9e8" stroke-width="2"/>
+                <circle cx="90" cy="90" r="4" fill="#b5c9e8"/>
+                <text x="90" y="120" text-anchor="middle" fill="#b5c9e8" font-size="7.5" font-family="sans-serif" letter-spacing="2">FLYBACK</text>
+              </svg>
+            </div>
+            <div class="watch-card__overlay">
+              <a href="#" class="watch-card__view">View Details</a>
+            </div>
+          </div>
+          <div class="watch-card__info">
+            <span class="watch-card__ref">ORR-F05</span>
+            <h3 class="watch-card__name">Flyback Titanium</h3>
+            <p class="watch-card__mat">Grade 5 Titanium — Rubber Strap</p>
+            <span class="watch-card__price">From CHF 165,000</span>
+          </div>
+        </div>
+
+        <div class="watch-card reveal" data-delay="320">
+          <div class="watch-card__img">
+            <div class="watch-card__visual" data-color="#d4a8c7">
+              <svg class="watch-svg" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="90" cy="90" r="75" fill="none" stroke="#d4a8c7" stroke-width="5"/>
+                <circle cx="90" cy="90" r="64" fill="#1a0f18" stroke="#d4a8c7" stroke-width="1.5"/>
+                <path d="M 90 30 A 60 60 0 0 1 150 90" fill="none" stroke="#d4a8c7" stroke-width="8" opacity="0.3"/>
+                <line x1="90" y1="90" x2="90" y2="48" stroke="#d4a8c7" stroke-width="1.5"/>
+                <line x1="90" y1="90" x2="118" y2="105" stroke="#d4a8c7" stroke-width="2.5"/>
+                <circle cx="90" cy="90" r="4" fill="#d4a8c7"/>
+                <text x="90" y="120" text-anchor="middle" fill="#d4a8c7" font-size="8" font-family="serif" letter-spacing="2">LADIES</text>
+              </svg>
+            </div>
+            <div class="watch-card__overlay">
+              <a href="#" class="watch-card__view">View Details</a>
+            </div>
+          </div>
+          <div class="watch-card__info">
+            <span class="watch-card__ref">ORR-L03</span>
+            <h3 class="watch-card__name">Ladies Diamond Set</h3>
+            <p class="watch-card__mat">Platinum — Pavé Diamonds</p>
+            <span class="watch-card__price">From CHF 490,000</span>
+          </div>
+        </div>
+
+        <div class="watch-card reveal" data-delay="400">
+          <div class="watch-card__img">
+            <div class="watch-card__visual" data-color="#a8c9a8">
+              <svg class="watch-svg" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+                <rect x="28" y="28" width="124" height="124" rx="28" fill="none" stroke="#a8c9a8" stroke-width="5"/>
+                <rect x="44" y="44" width="92" height="92" rx="18" fill="#0e1a0f" stroke="#a8c9a8" stroke-width="1.5"/>
+                <circle cx="90" cy="78" r="18" fill="none" stroke="#a8c9a8" stroke-width="1"/>
+                <line x1="90" y1="78" x2="90" y2="64" stroke="#a8c9a8" stroke-width="1.5"/>
+                <line x1="90" y1="78" x2="100" y2="78" stroke="#a8c9a8" stroke-width="2"/>
+                <circle cx="90" cy="78" r="3" fill="#a8c9a8"/>
+                <rect x="58" y="105" width="64" height="18" rx="4" fill="none" stroke="#a8c9a8" stroke-width="1" opacity="0.5"/>
+                <text x="90" y="118" text-anchor="middle" fill="#a8c9a8" font-size="6" font-family="sans-serif" letter-spacing="2">SMARTWATCH</text>
+              </svg>
+            </div>
+            <div class="watch-card__overlay">
+              <a href="#" class="watch-card__view">View Details</a>
+            </div>
+          </div>
+          <div class="watch-card__info">
+            <span class="watch-card__ref">ORR-S22</span>
+            <h3 class="watch-card__name">Hybrid Connected</h3>
+            <p class="watch-card__mat">Cermet Case — Composite Strap</p>
+            <span class="watch-card__price">From CHF 95,000</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BRAND STORY ========== -->
+  <section class="brand" id="brand">
+    <div class="brand__bg-text">HERITAGE</div>
+    <div class="container brand__inner">
+      <div class="brand__visual reveal">
+        <div class="brand__movement">
+          <div class="movement-gear movement-gear--1"></div>
+          <div class="movement-gear movement-gear--2"></div>
+          <div class="movement-gear movement-gear--3"></div>
+          <div class="movement-gear movement-gear--4"></div>
+          <svg class="movement-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="200" cy="200" r="190" fill="none" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+            <circle cx="200" cy="200" r="150" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.15" stroke-dasharray="5 5"/>
+            <circle cx="200" cy="200" r="100" fill="none" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+            <!-- Gear teeth -->
+            <circle cx="200" cy="200" r="40" fill="none" stroke="var(--accent)" stroke-width="2"/>
+            <circle cx="200" cy="200" r="8" fill="var(--accent)" opacity="0.8"/>
+            <!-- Bridge lines -->
+            <line x1="200" y1="60" x2="200" y2="340" stroke="currentColor" stroke-width="0.5" opacity="0.1"/>
+            <line x1="60" y1="200" x2="340" y2="200" stroke="currentColor" stroke-width="0.5" opacity="0.1"/>
+          </svg>
+        </div>
+      </div>
+      <div class="brand__content">
+        <span class="section-label reveal">Our Heritage</span>
+        <h2 class="section-title reveal">Challenging the <em>Boundaries</em> of Horology</h2>
+        <p class="brand__text reveal">Founded in the mountains of Le Locle, ORRERY was born from an obsession with what a watch could be when freed from convention. Our movement designers reject the ordinary — each complication a challenge solved through engineering innovation rather than inherited tradition.</p>
+        <p class="brand__text reveal">Every case, every bridge, every wheel train is machined to tolerances measured in microns. This is not watchmaking as craft alone — it is watchmaking as philosophy.</p>
+        <div class="brand__stats reveal">
+          <div class="stat">
+            <span class="stat__num" data-target="28">0</span>
+            <span class="stat__label">Years of Mastery</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-target="340">0</span>
+            <span class="stat__label">Pieces Per Year</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-target="47">0</span>
+            <span class="stat__label">Patent Holdings</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-target="12">0</span>
+            <span class="stat__label">Complications</span>
+          </div>
+        </div>
+        <a href="#" class="btn btn--primary reveal">Read Our Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PARTNERS ========== -->
+  <section class="partners" id="partners">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Ambassadors</span>
+        <h2 class="section-title">Champions Who Choose ORRERY</h2>
+      </div>
+      <div class="partners__grid">
+
+        <div class="partner-card reveal" data-delay="0">
+          <div class="partner-card__visual">
+            <svg viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg">
+              <rect x="0" y="0" width="160" height="200" fill="#111"/>
+              <circle cx="80" cy="70" r="40" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+              <circle cx="80" cy="62" r="22" fill="#222"/>
+              <ellipse cx="80" cy="105" rx="35" ry="28" fill="#222"/>
+              <rect x="45" y="130" width="70" height="60" fill="#1a1a1a" rx="4"/>
+            </svg>
+          </div>
+          <div class="partner-card__info">
+            <span class="partner-card__sport">Formula 1</span>
+            <h3 class="partner-card__name">Max Laurent</h3>
+            <p class="partner-card__detail">4× World Champion</p>
+            <span class="partner-card__watch">Wearing ORR-C08</span>
+          </div>
+        </div>
+
+        <div class="partner-card reveal" data-delay="100">
+          <div class="partner-card__visual">
+            <svg viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg">
+              <rect x="0" y="0" width="160" height="200" fill="#0d0d0d"/>
+              <circle cx="80" cy="70" r="40" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+              <circle cx="80" cy="62" r="22" fill="#1c1c1c"/>
+              <ellipse cx="80" cy="105" rx="35" ry="28" fill="#1c1c1c"/>
+              <rect x="45" y="130" width="70" height="60" fill="#161616" rx="4"/>
+            </svg>
+          </div>
+          <div class="partner-card__info">
+            <span class="partner-card__sport">Tennis</span>
+            <h3 class="partner-card__name">Rafael Montoya</h3>
+            <p class="partner-card__detail">Grand Slam Champion</p>
+            <span class="partner-card__watch">Wearing ORR-T01</span>
+          </div>
+        </div>
+
+        <div class="partner-card reveal" data-delay="200">
+          <div class="partner-card__visual">
+            <svg viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg">
+              <rect x="0" y="0" width="160" height="200" fill="#0a0a0a"/>
+              <circle cx="80" cy="70" r="40" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+              <circle cx="80" cy="62" r="22" fill="#181818"/>
+              <ellipse cx="80" cy="105" rx="35" ry="28" fill="#181818"/>
+              <rect x="45" y="130" width="70" height="60" fill="#141414" rx="4"/>
+            </svg>
+          </div>
+          <div class="partner-card__info">
+            <span class="partner-card__sport">Golf</span>
+            <h3 class="partner-card__name">Haruki Nakamura</h3>
+            <p class="partner-card__detail">Masters Champion</p>
+            <span class="partner-card__watch">Wearing ORR-P12</span>
+          </div>
+        </div>
+
+        <div class="partner-card reveal" data-delay="300">
+          <div class="partner-card__visual">
+            <svg viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg">
+              <rect x="0" y="0" width="160" height="200" fill="#0e0e0e"/>
+              <circle cx="80" cy="70" r="40" fill="none" stroke="var(--accent)" stroke-width="1.5"/>
+              <circle cx="80" cy="62" r="22" fill="#1e1e1e"/>
+              <ellipse cx="80" cy="105" rx="35" ry="28" fill="#1e1e1e"/>
+              <rect x="45" y="130" width="70" height="60" fill="#181818" rx="4"/>
+            </svg>
+          </div>
+          <div class="partner-card__info">
+            <span class="partner-card__sport">Sailing</span>
+            <h3 class="partner-card__name">Elena Vasquez</h3>
+            <p class="partner-card__detail">Olympic Gold 2024</p>
+            <span class="partner-card__watch">Wearing ORR-L03</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="brand-partners reveal">
+        <span class="section-label">Official Partners</span>
+        <div class="brand-partners__logos">
+          <div class="brand-logo">FORMULA<br/>ORBIT</div>
+          <div class="brand-logo">GRAND<br/>PRIX</div>
+          <div class="brand-logo">ARCTIC<br/>YACHTS</div>
+          <div class="brand-logo">ATLAS<br/>SPORTS</div>
+          <div class="brand-logo">PINNACLE<br/>RACING</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SHOWCASE / SLIDER ========== -->
+  <section class="showcase" id="showcase">
+    <div class="showcase__track-container">
+      <div class="showcase__slides" id="showcaseSlides">
+
+        <div class="showcase__slide active">
+          <div class="showcase__slide-bg" style="background: linear-gradient(135deg,#0d0d0d 0%, #1a1208 100%)"></div>
+          <div class="container showcase__inner">
+            <div class="showcase__info">
+              <span class="section-label">Featured</span>
+              <h2 class="showcase__title">Tourbillon Skeleton<br/><em>Rose Gold</em></h2>
+              <ul class="showcase__specs">
+                <li><span>Case Material</span><strong>18K Rose Gold</strong></li>
+                <li><span>Movement</span><strong>Manual Wind, 72h Power Reserve</strong></li>
+                <li><span>Diameter</span><strong>42.7mm × 13.2mm</strong></li>
+                <li><span>Water Resistance</span><strong>30m / 3 ATM</strong></li>
+                <li><span>Limited Edition</span><strong>30 Pieces Worldwide</strong></li>
+              </ul>
+              <a href="#" class="btn btn--primary">Enquire Now</a>
+            </div>
+            <div class="showcase__dial">
+              <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="showcase__svg">
+                <circle cx="150" cy="150" r="140" fill="none" stroke="#c8a96e" stroke-width="8"/>
+                <circle cx="150" cy="150" r="125" fill="#1a1208" stroke="#c8a96e" stroke-width="2"/>
+                <circle cx="150" cy="150" r="118" fill="none" stroke="#c8a96e" stroke-width="0.5" stroke-dasharray="3 7"/>
+                <line x1="150" y1="38" x2="150" y2="60" stroke="#c8a96e" stroke-width="3"/>
+                <line x1="238" y1="90" x2="220" y2="100" stroke="#c8a96e" stroke-width="2"/>
+                <line x1="262" y1="150" x2="240" y2="150" stroke="#c8a96e" stroke-width="3"/>
+                <line x1="238" y1="210" x2="220" y2="200" stroke="#c8a96e" stroke-width="2"/>
+                <line x1="150" y1="262" x2="150" y2="240" stroke="#c8a96e" stroke-width="3"/>
+                <line x1="62" y1="210" x2="80" y2="200" stroke="#c8a96e" stroke-width="2"/>
+                <line x1="38" y1="150" x2="60" y2="150" stroke="#c8a96e" stroke-width="3"/>
+                <line x1="62" y1="90" x2="80" y2="100" stroke="#c8a96e" stroke-width="2"/>
+                <line x1="150" y1="150" x2="150" y2="80" stroke="#c8a96e" stroke-width="2" stroke-linecap="round"/>
+                <line x1="150" y1="150" x2="195" y2="155" stroke="#c8a96e" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="150" cy="150" r="6" fill="#c8a96e"/>
+                <text x="150" y="185" text-anchor="middle" fill="#c8a96e" font-size="11" font-family="serif" letter-spacing="4">TOURBILLON</text>
+                <text x="150" y="200" text-anchor="middle" fill="#c8a96e" font-size="8" font-family="serif" letter-spacing="2" opacity="0.6">ORRERY</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase__slide">
+          <div class="showcase__slide-bg" style="background: linear-gradient(135deg,#080d0d 0%, #081818 100%)"></div>
+          <div class="container showcase__inner">
+            <div class="showcase__info">
+              <span class="section-label">Sport</span>
+              <h2 class="showcase__title">Chronograph<br/><em>NTPT Carbon</em></h2>
+              <ul class="showcase__specs">
+                <li><span>Case Material</span><strong>Grade 5 Titanium</strong></li>
+                <li><span>Movement</span><strong>Auto, Flyback Chronograph</strong></li>
+                <li><span>Diameter</span><strong>45mm × 14.8mm</strong></li>
+                <li><span>Water Resistance</span><strong>100m / 10 ATM</strong></li>
+                <li><span>Limited Edition</span><strong>50 Pieces Worldwide</strong></li>
+              </ul>
+              <a href="#" class="btn btn--primary">Enquire Now</a>
+            </div>
+            <div class="showcase__dial">
+              <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="showcase__svg">
+                <rect x="20" y="20" width="260" height="260" rx="40" fill="none" stroke="#8ecfc9" stroke-width="7"/>
+                <rect x="38" y="38" width="224" height="224" rx="28" fill="#081818" stroke="#8ecfc9" stroke-width="2"/>
+                <circle cx="110" cy="120" r="28" fill="none" stroke="#8ecfc9" stroke-width="1.5"/>
+                <circle cx="190" cy="120" r="28" fill="none" stroke="#8ecfc9" stroke-width="1.5"/>
+                <circle cx="150" cy="195" r="28" fill="none" stroke="#8ecfc9" stroke-width="1.5"/>
+                <line x1="150" y1="150" x2="150" y2="90" stroke="#8ecfc9" stroke-width="2"/>
+                <line x1="150" y1="150" x2="185" y2="148" stroke="#8ecfc9" stroke-width="3"/>
+                <circle cx="150" cy="150" r="5" fill="#8ecfc9"/>
+                <text x="150" y="238" text-anchor="middle" fill="#8ecfc9" font-size="8" font-family="sans-serif" letter-spacing="3">CHRONOGRAPH</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase__slide">
+          <div class="showcase__slide-bg" style="background: linear-gradient(135deg,#0d0a08 0%, #1a1008 100%)"></div>
+          <div class="container showcase__inner">
+            <div class="showcase__info">
+              <span class="section-label">Haute Horlogerie</span>
+              <h2 class="showcase__title">Perpetual<br/><em>Calendar White Gold</em></h2>
+              <ul class="showcase__specs">
+                <li><span>Case Material</span><strong>18K White Gold</strong></li>
+                <li><span>Movement</span><strong>Auto, Perpetual Calendar</strong></li>
+                <li><span>Diameter</span><strong>39mm × 11.6mm</strong></li>
+                <li><span>Water Resistance</span><strong>30m / 3 ATM</strong></li>
+                <li><span>Limited Edition</span><strong>20 Pieces Worldwide</strong></li>
+              </ul>
+              <a href="#" class="btn btn--primary">Enquire Now</a>
+            </div>
+            <div class="showcase__dial">
+              <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="showcase__svg">
+                <circle cx="150" cy="150" r="140" fill="none" stroke="#e8d5b7" stroke-width="7"/>
+                <circle cx="150" cy="150" r="128" fill="#1a1008" stroke="#e8d5b7" stroke-width="1.5"/>
+                <circle cx="150" cy="150" r="122" fill="none" stroke="#e8d5b7" stroke-width="0.5" stroke-dasharray="1 10"/>
+                <line x1="150" y1="150" x2="150" y2="72" stroke="#e8d5b7" stroke-width="2"/>
+                <line x1="150" y1="150" x2="200" y2="162" stroke="#e8d5b7" stroke-width="3"/>
+                <circle cx="150" cy="150" r="6" fill="#e8d5b7"/>
+                <text x="150" y="192" text-anchor="middle" fill="#e8d5b7" font-size="10" font-family="serif" letter-spacing="3">PERPETUAL</text>
+                <text x="150" y="118" text-anchor="middle" fill="#e8d5b7" font-size="7" font-family="serif" letter-spacing="2" opacity="0.6">APR 2025</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="showcase__controls">
+        <button class="showcase__btn showcase__btn--prev" id="slidePrev" aria-label="Previous">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15,18 9,12 15,6"/></svg>
+        </button>
+        <div class="showcase__dots" id="showcaseDots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <button class="showcase__btn showcase__btn--next" id="slideNext" aria-label="Next">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9,18 15,12 9,6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWS ========== -->
+  <section class="news" id="news">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Journal</span>
+        <h2 class="section-title">Latest from ORRERY</h2>
+      </div>
+      <div class="news__grid">
+
+        <article class="news-card news-card--featured reveal">
+          <div class="news-card__img">
+            <svg viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#1a1208"/>
+                  <stop offset="100%" stop-color="#2a1e08"/>
+                </linearGradient>
+              </defs>
+              <rect width="600" height="320" fill="url(#g1)"/>
+              <circle cx="300" cy="160" r="100" fill="none" stroke="#c8a96e" stroke-width="2" opacity="0.4"/>
+              <circle cx="300" cy="160" r="70" fill="none" stroke="#c8a96e" stroke-width="1" opacity="0.3"/>
+              <text x="300" y="175" text-anchor="middle" fill="#c8a96e" font-size="28" font-family="serif" letter-spacing="6" opacity="0.6">BASEL 2025</text>
+            </svg>
+          </div>
+          <div class="news-card__body">
+            <span class="news-card__cat">Exhibitions</span>
+            <time class="news-card__date">12 May 2025</time>
+            <h3 class="news-card__title">ORRERY Unveils Three New Complications at Watches & Wonders Geneva</h3>
+            <p class="news-card__excerpt">The Manufacture presented its most complex movement to date — a double-axis tourbillon with instantaneous perpetual calendar, requiring over 600 individual components.</p>
+            <a href="#" class="news-card__link">Read More
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <div class="news__side">
+          <article class="news-card news-card--small reveal" data-delay="100">
+            <div class="news-card__body">
+              <span class="news-card__cat">Heritage</span>
+              <time class="news-card__date">3 May 2025</time>
+              <h3 class="news-card__title">The Architecture of Time: Inside Our Le Locle Manufacture</h3>
+              <a href="#" class="news-card__link">Read More <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></a>
+            </div>
+          </article>
+          <article class="news-card news-card--small reveal" data-delay="200">
+            <div class="news-card__body">
+              <span class="news-card__cat">Ambassadors</span>
+              <time class="news-card__date">28 Apr 2025</time>
+              <h3 class="news-card__title">Max Laurent Wins Season Opener — Wearing the ORR-C08 at the Podium</h3>
+              <a href="#" class="news-card__link">Read More <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></a>
+            </div>
+          </article>
+          <article class="news-card news-card--small reveal" data-delay="300">
+            <div class="news-card__body">
+              <span class="news-card__cat">Craft</span>
+              <time class="news-card__date">18 Apr 2025</time>
+              <h3 class="news-card__title">NTPT Carbon: The Material That Redefined Sport Watchmaking</h3>
+              <a href="#" class="news-card__link">Read More <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__newsletter">
+      <div class="container footer__newsletter-inner">
+        <div class="footer__nl-text reveal">
+          <h3>Stay in Time</h3>
+          <p>Exclusive access to new releases, private previews, and editorial content.</p>
+        </div>
+        <form class="footer__nl-form reveal" onsubmit="return false;">
+          <input type="email" placeholder="Your email address" />
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__main">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo">ORRERY</a>
+          <p>Engineering time beyond convention. Le Locle, Switzerland.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter/X">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.7 5.3 4.3 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.95C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="#">Tourbillon</a></li>
+            <li><a href="#">Chronograph</a></li>
+            <li><a href="#">Perpetual Calendar</a></li>
+            <li><a href="#">Flyback</a></li>
+            <li><a href="#">Ladies</a></li>
+            <li><a href="#">Limited Editions</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Manufacture</h4>
+          <ul>
+            <li><a href="#">Heritage</a></li>
+            <li><a href="#">Craftsmanship</a></li>
+            <li><a href="#">Movements</a></li>
+            <li><a href="#">Materials</a></li>
+            <li><a href="#">Certifications</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Boutiques</a></li>
+            <li><a href="#">Servicing</a></li>
+            <li><a href="#">Private Previews</a></li>
+            <li><a href="#">Authentication</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© 2025 ORRERY Timepieces SA. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
